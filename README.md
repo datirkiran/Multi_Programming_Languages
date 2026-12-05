@@ -7,6 +7,7 @@ I am a Software Developer passionate about:
 * C Programming
 * C++
 * Java
+* JavaScript
 * Data Structures & Algorithms
 * Linux
 * Git & GitHub
@@ -22,7 +23,9 @@ Currently focused on improving problem-solving skills and building real-world pr
 * C
 * C++
 * Java
+* JavaScript
 * SQL
+* NoSQL
 
 ### Tools
 
@@ -72,6 +75,7 @@ Currently focused on improving problem-solving skills and building real-world pr
 * ✅ C Programming
 * ✅ C++
 * ✅ Java
+* ✅ JavaScript
 * 🔄 Spring Boot
 * 🔄 Data Structures
 * ⏳ System Design
